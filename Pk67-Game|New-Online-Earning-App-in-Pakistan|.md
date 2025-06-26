@@ -1,0 +1,1 @@
+[PK67 app](https://pk67.cloud/) is a popular app in Pakistan as of 2025; it is an Android app where users play games and earn real money. The app is 100% safe and lets users make friends and chat. Designed especially for players in Pakistan, this app combines the thrill of casino games with innovative features to keep users engaged.
