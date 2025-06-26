@@ -1,0 +1,3 @@
+[Winpkr login](https://thewinpkr.com/) game is literally about winning money in PKR while having unlimited fun playing casino games. Download the app and earn handsome amount. Playing games will not only improve your focusing skills but also bring you a lot of money. Once you earn, you can withdraw via Easypaisa or Jazz cash and the process is simple.
+
+Furthermore, you can get your hands on the best deals, bonuses and rewards. The moment you join the app; you will start earning by getting a welcome bonus. Keep checking your reward center as it always has something to offer for free. Finally, the app is safe, secure and the performance is unmatchable. Through RNG system, it makes sure there is no illegal activity going on and games are played fairly.
